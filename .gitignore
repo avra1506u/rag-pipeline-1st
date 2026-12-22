@@ -12,3 +12,5 @@ wheels/
 data/pdf_candidates/
 .DS_Store
 data/vector_store/
+data/
+.DS_Store
